@@ -1,6 +1,5 @@
 # Student-Marks-Predictor-ML-Streamlit
 
-# Student Marks Prediction using Machine Learning
 
 A beginner-friendly Machine Learning web application built using **Python, Scikit-learn, and Streamlit** that predicts a student's expected examination marks based on the number of study hours.
 
